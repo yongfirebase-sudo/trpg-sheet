@@ -1,7 +1,6 @@
 // src/pages/Room.js
 import { useState } from "react";
 import { useParams } from "react-router-dom";
-import MapBoard from "../components/MapBoard";
 import Chat from "../components/Chat";
 import Dice from "../components/Dice";
 
