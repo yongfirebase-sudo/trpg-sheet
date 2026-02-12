@@ -1,0 +1,9 @@
+/* index.css の先頭などに追加 */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #121212; /* 黒基調 */
+  color: #eee;
+  font-family: 'Inter', sans-serif;
+}
